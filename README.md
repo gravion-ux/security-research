@@ -12,6 +12,8 @@
 | --- | --- | --- | --- | --- | --- |
 | 1 | [Kirki (WordPress plugin)](kirki-6.4.3-editor-stored-xss.md) | Authenticated (Editor+) Stored XSS in Select / Radio-Group rendering (CWE-79) | ≤ 6.4.3 | Medium (CVSS ~6.4) | Disclosed to Themeum, 23 Nov 2026 |
 | 2 | [Depicter (WordPress plugin)](depicter-4.8.6-import-stored-xss.md) | Authenticated (Editor+) Stored XSS via slider import — incomplete fix of CVE-2026-113471 | ≤ 4.8.6 | Medium (CVSS 5.4) | Disclosed to Averta, 23 Nov 2026 |
+| 3 | [Booking Activities (WordPress plugin)](booking-activities-1.19.8-inactive-form-registration.md) | Unauthenticated account creation via deactivated booking form (CWE-862) | ≤ 1.19.8 | Medium (CVSS ~5.3) | Fixed by vendor in 1.19.9, changelog credit |
+| 4 | [WP Migration Duplicator (WordPress plugin)](wp-migration-duplicator-1.6.2-vendor-confirmed.md) | Incomplete fix of CVE-2026-120530; ungated feedback AJAX action | 1.6.2 | Medium | Vendor-confirmed 25 Nov 2026, fix in progress |
 
 ## Method
 
