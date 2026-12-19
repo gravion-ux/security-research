@@ -1,5 +1,16 @@
 # BA Book Everything 1.8.38 — Zero-Total Orders Skip Manual Confirmation
 
+| Field | Detail |
+| --- | --- |
+| Product | BA Book Everything (WordPress plugin, Booking Algorithms) |
+| Vendor | Booking Algorithms |
+| Affected versions | 1.8.38 (manual availability confirmation configured) |
+| Vulnerability | Business logic — zero-total orders skip manual confirmation |
+| Required privilege | Customer placing a zero-total booking |
+| Severity | Medium (estimated) |
+| Disclosed | 5 Dec 2026, privately to the vendor; fixed in 1.8.39 |
+| Tested | Local lab only; no third-party site was tested |
+
 **Researcher:** Priyanshu Kumar Thakur · [github.com/gravion-ux](https://github.com/gravion-ux) · [Portfolio](https://gravion-ux.github.io/portfolio/)
 **Product:** BA Book Everything (WordPress plugin, Booking Algorithms)
 **Affected:** 1.8.38 (manual availability confirmation configured)
@@ -34,3 +45,18 @@ complete zero-total orders automatically when confirmation mode is automatic
 or payment is already expected. This is the direction the vendor's 1.8.39
 security update implements: manual order confirmation can no longer be
 skipped for orders with zero amount.
+
+## Reproduction
+
+In a local WordPress lab with BA Book Everything 1.8.38 and manual
+availability confirmation configured, a zero-total booking completed
+immediately as `payment_received` instead of moving to `av_confirmation`
+for administrator review. A non-zero manual order correctly went to
+`av_confirmation`, confirming the manual gate was skipped only on the
+zero-total path.
+
+## Notes
+
+Vendor-confirmed and fixed in 1.8.39, with changelog credit to
+Priyanshu Kumar Thakur on WordPress.org. No bug bounty program is
+operated by the vendor.
