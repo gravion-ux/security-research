@@ -36,6 +36,7 @@ NON_ADVISORY = {
     "CONTRIBUTING.md",
     "SECURITY.md",
     "CODE_OF_CONDUCT.md",
+    "CHANGELOG.md",
 }
 
 REQUIRED_FIELDS = [
